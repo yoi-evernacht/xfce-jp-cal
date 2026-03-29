@@ -41,19 +41,6 @@ SHUBUN  名前                 # 秋分の日（天文計算）
 sudo pacman -S rust gtk3 xfce4-panel base-devel
 ```
 
-### Debian / Ubuntu / Linux Mint
-
-```bash
-sudo apt install rustup libgtk-3-dev libxfce4panel-2.0-dev pkg-config
-rustup default stable
-```
-
-### Fedora
-
-```bash
-sudo dnf install rust cargo gtk3-devel xfce4-panel-devel pkgconf
-```
-
 ## インストール
 
 ### 1. リポジトリの取得
