@@ -1,0 +1,10 @@
+[Xfce Panel]
+Type=X-XFCE-PanelPlugin
+Name=JP Calendar
+Name[ja]=日本語カレンダー
+Comment=Date/time display with Japanese holiday calendar
+Comment[ja]=日本の祝日対応カレンダー付き日時表示
+Icon=xfce4-clock
+X-XFCE-Module=xfce_jp_cal
+X-XFCE-Internal=FALSE
+X-XFCE-API=2.0

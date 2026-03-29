@@ -1,0 +1,28 @@
+[package]
+name = "xfce-jp-cal"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[lib]
+name = "xfce_jp_cal"
+crate-type = ["cdylib"]
+
+[dependencies]
+gtk = { version = "0.18", features = ["v3_24"] }
+glib = "0.18"
+gdk = "0.18"
+cairo-rs = "0.18"
+chrono = { version = "0.4", features = ["unstable-locales"] }
+glib-sys = "0.18"
+gobject-sys = "0.18"
+gdk-sys = "0.18"
+gtk-sys = "0.18"
+pango = "0.18"
+
+[build-dependencies]
+# build.rs uses only std
+
+[profile.release]
+strip = true
+opt-level = "s"
