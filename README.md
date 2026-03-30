@@ -46,7 +46,7 @@ sudo pacman -S rust gtk3 xfce4-panel base-devel
 ### 1. リポジトリの取得
 
 ```bash
-git clone https://github.com/youruser/xfce-jp-cal.git
+git clone https://github.com/yoi-evernacht/xfce-jp-cal.git
 cd xfce-jp-cal
 ```
 
